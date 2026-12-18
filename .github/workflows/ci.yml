@@ -71,3 +71,9 @@ jobs:
 
           echo "Checking REST endpoint /api/products..."
           curl -sf http://localhost:8080/cicd2/api/products | grep "Laptop"
+  
+          echo "Testing new feature in index.jsp..."
+          curl -sf http://localhost:8080/cicd2/index.jsp | grep "Tablet Added 2"
+
+          echo "Testing new product in /cicd2/api/products..."
+          curl -sf http://localhost:8080/cicd2/api/products | grep "Regalo Navidad"
